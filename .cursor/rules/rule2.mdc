@@ -1,0 +1,15 @@
+
+# Table Usage Guidelines
+
+When creating or editing tables in documentation, follow these Backbase table guidelines to put your best row forward.
+
+## Table Formatting Rules
+
+**Required Elements:**
+- Begin with an introductory sentence: "The following table shows..." (no captions needed)
+- Ensure each cell has a value. Use "N/A" for null data
+- Apply headings only to the first column and first row
+- Make headings concise, omitting articles and punctuation
+- Order rows alphabetically or logically
+- Left-align content, except center icons like ✔
+- Keep Description column content rigorously edited and concise
